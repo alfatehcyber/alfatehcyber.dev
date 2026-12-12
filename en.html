@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdulrahman Sheikh | Alfateh</title>
+<meta name="description" content="Abdulrahman Sheikh studies cybersecurity at UTM, builds websites and apps, and offers individuals and small teams clearly scoped technical services.">
+<link rel="canonical" href="https://alfatehcyber.dev/en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alfateh Cyber">
+<meta property="og:url" content="https://alfatehcyber.dev/en.html">
+<meta property="og:title" content="Abdulrahman Sheikh | Alfateh">
+<meta property="og:description" content="Websites, apps, and cybersecurity explained in Arabic.">
+<meta property="og:image" content="https://alfatehcyber.dev/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Alfateh logo and a photo of Abdulrahman Sheikh">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ar" href="https://alfatehcyber.dev/">
+<link rel="alternate" hreflang="en" href="https://alfatehcyber.dev/en.html">
+<link rel="icon" href="assets/gate.svg">
+<link rel="preload" href="assets/plex-arabic-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<canvas id="world" aria-hidden="true"></canvas>
+<header class="site-header band-dark">
+  <div class="wrap header-inner">
+    <a class="brand" href="#hero"><img src="assets/logo.png" alt="Alfateh" width="110" height="35"></a>
+    <nav class="site-nav" aria-label="Page sections">
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#work">Lab</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <a class="locale" href="./" lang="ar" hreflang="ar">عربي</a>
+      <a class="btn btn-small" href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section id="hero" data-shape="gate" class="band-dark hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title">Abdulrahman Sheikh<span class="accent" aria-hidden="true">.</span></h1>
+      <p class="hero-line">I build websites and apps, and explain cybersecurity in Arabic.</p>
+      <p class="hero-sub">From Yemen to Malaysia. I study cybersecurity at UTM, train in authorized labs, and offer individuals and small teams clearly scoped technical services.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#services">Request a service</a>
+        <a class="btn btn-ghost" href="#projects">Browse projects</a>
+      </div>
+      <ul class="facts" aria-label="At a glance">
+        <li>Studying at UTM</li>
+        <li>Training on HTB Academy and TryHackMe</li>
+        <li><a href="https://github.com/alfatehcyber">Projects on GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects" data-shape="network" class="band-light" aria-labelledby="projects-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="projects-title">Selected projects and labs</h2>
+      <p class="lead">Things I built myself, and labs where I documented what I learned.</p>
+    </div>
+    <div class="projects-layout">
+      <article class="feature">
+        <p class="tag">Blue team / Splunk</p>
+        <h3>SOC Home Lab &amp; Incident Investigation</h3>
+        <p>Built a VirtualBox SOC lab with Splunk, Windows Security, and Sysmon logs. Investigated authentication events, validated an alert, and documented the findings in an incident report.</p>
+        <details class="feature-more">
+          <summary>Project details</summary>
+          <p>I built a virtual training environment in VirtualBox with Windows 10 and Sysmon forwarding logs to Splunk Enterprise on Ubuntu. I reviewed failed logons (Event ID 4625) and successful SMB logons (Event ID 4624), wrote SPL searches to investigate and validate an alert, and documented the findings in incident report INC-2026-001.</p>
+        </details>
+      </article>
+
+      <aside class="htb" aria-labelledby="htb-title">
+        <h3 id="htb-title">My HTB Academy progress</h3>
+        <div class="htb-meta">
+          <div><span>Level</span><strong>17</strong></div>
+          <div><span>Completed modules</span><strong>07</strong></div>
+        </div>
+        <ul class="htb-modules" aria-label="Completed HTB Academy modules">
+          <li>Learning Process</li>
+          <li>Intro to Academy</li>
+          <li>Linux Fundamentals</li>
+          <li>Network Enumeration With Nmap</li>
+          <li>Information Gathering - Web Edition</li>
+          <li>Web Requests</li>
+          <li>Introduction to Web Applications</li>
+        </ul>
+        <p class="htb-updated">Updated: 3 December 2026</p>
+      </aside>
+
+      <ul class="repos">
+        <li><a href="https://github.com/alfatehcyber/rentmanager">
+          <span class="tag">React / Supabase</span>
+          <strong>RentManager</strong>
+          <span class="repo-desc">A property and room rental management application built with React and Supabase.</span>
+        </a></li>
+        <li><a href="https://github.com/alfatehcyber/cybersecurity-journey">
+          <span class="tag">Notes / Labs</span>
+          <strong>Cybersecurity Journey</strong>
+          <span class="repo-desc">Notes on networks, Linux, and web security, with exercises from Hack The Box Academy and TryHackMe.</span>
+        </a></li>
+        <li><a href="https://github.com/alfatehcyber/Alien-Buster11">
+          <span class="tag">C++ / CMake</span>
+          <strong>Alien Buster</strong>
+          <span class="repo-desc">A C++ space game with a player ship, enemies, scoring, and component tests.</span>
+        </a></li>
+      </ul>
+      <p class="repos-more"><a class="link" href="https://github.com/alfatehcyber">All my repositories on GitHub</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="services" data-shape="shield" class="band-dark" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="services-title">Technical help, clearly scoped</h2>
+      <p class="lead">I offer individuals and small teams web, networking and database services, plus basic, clearly scoped security reviews.</p>
+      <p class="lead">The aim is fewer openings for attack: clearer settings, tighter permissions, and a scope agreed in advance.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card"><h3>Websites and small fixes</h3><p>Responsive profile sites and landing pages, plus small fixes to existing pages, with scope agreed before work begins.</p></article>
+      <article class="service-card"><h3>Basic website settings review</h3><p>A look at HTTPS, updates, access settings, backups, and security headers, with notes and suggested next steps. Not a full penetration test or a security guarantee.</p></article>
+      <article class="service-card"><h3>Small project databases</h3><p>Organize tables, relationships, and basic access rules; connect a database such as Supabase to a web app where suitable.</p></article>
+      <article class="service-card"><h3>Home and small-office networks</h3><p>Router and Wi-Fi setup, connectivity and computer troubleshooting, plus updates and backups.</p></article>
+    </div>
+    <div class="service-note">
+      <p>Security reviews are limited to systems you own or are explicitly authorized to test, within a scope agreed in advance.</p>
+      <a class="btn" href="mailto:alfatehcyber@gmail.com?subject=Service%20inquiry">Ask about a service</a>
+    </div>
+  </div>
+</section>
+
+<section id="work" data-shape="packets" class="band-light" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="work-title">Inside the lab</h2>
+      <p class="lead">Three ways I study how data moves, where permissions are enforced, and how security signals are interpreted.</p>
+    </div>
+    <div class="cases">
+      <details><summary>Reading network traffic</summary><p>I read the source, destination, and protocol of a packet in Wireshark, then compare the ICMP request and reply.</p></details>
+      <details><summary>Web application security</summary><p>In an authorized lab, I compare server responses for two accounts to see where permissions are enforced.</p></details>
+      <details><summary>Security alert analysis</summary><p>I build a timeline of the sign-in, device, and later changes to decide what warrants investigation.</p></details>
+    </div>
+
+    <div class="blueprint" id="blueprint">
+      <h3>From signal to response</h3>
+      <p class="lead">A training scenario showing how logs, triage, and response work together after a sign-in from a new device.</p>
+      <fieldset class="flow">
+        <legend>Choose a stage to explore</legend>
+        <input type="radio" name="phase" id="sense" checked><label for="sense">1. Detection</label>
+        <input type="radio" name="phase" id="triage"><label for="triage">2. Triage</label>
+        <input type="radio" name="phase" id="respond"><label for="respond">3. Response</label>
+        <div class="pipeline" aria-hidden="true"><span>Identity logs</span><i>→</i><span>SIEM triage</span><i>→</i><span>Response playbook</span></div>
+        <div class="flow-copy">
+          <article><h4>Where did the signal come from?</h4><p>The identity system records a sign-in from a new device and forwards the time and device identifier to the monitoring platform.</p></article>
+          <article><h4>What makes the alert more urgent?</h4><p>Compare the device and timing with normal account activity and look for later changes, such as a new recovery email.</p></article>
+          <article><h4>What if unauthorized activity is confirmed?</h4><p>Verify with the account owner and document the evidence. If unauthorized activity is confirmed, revoke suspicious sessions according to the response playbook.</p></article>
+        </div>
+      </fieldset>
+    </div>
+  </div>
+</section>
+
+<section id="about" data-shape="globe" class="band-sand" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <figure class="arch-portrait"><img src="assets/portrait-cutout.webp" width="560" height="856" alt="Abdulrahman Sheikh" loading="lazy" decoding="async"></figure>
+    <div class="about-copy">
+      <h2 id="about-title">From Yemen to Malaysia</h2>
+      <p>I study cybersecurity at Universiti Teknologi Malaysia (UTM), focusing on network analysis, web security, and penetration-testing fundamentals, through hands-on exercises in authorized labs.</p>
+      <p>Alongside security, I build websites, web apps, and mobile apps, and have hands-on experience with databases, as in RentManager, built with React and Supabase.</p>
+      <p>Through Alfateh, I share my learning journey in Arabic, from everyday digital security to how I approach a lab.</p>
+      <ul class="chips" aria-label="Learning platforms"><li>Hack The Box</li><li>TryHackMe</li><li>Green Armor</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" data-shape="gate" class="band-dark" aria-labelledby="contact-title">
+  <div class="wrap contact-inner">
+    <h2 id="contact-title">Get in touch</h2>
+    <p class="lead">For service inquiries, project ideas, or technical collaboration.</p>
+    <a class="contact-email" href="mailto:alfatehcyber@gmail.com">alfatehcyber@gmail.com</a>
+    <ul class="contact-links">
+      <li><a href="https://www.instagram.com/alfatehcyber/">Instagram @alfatehcyber</a></li>
+      <li><a href="https://www.linkedin.com/in/abdulrahman-khaled-abdullah-sheikh-753328338/">LinkedIn</a></li>
+      <li><a href="https://github.com/alfatehcyber">GitHub alfatehcyber</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer band-dark">
+  <div class="wrap footer-inner">
+    <span>Abdulrahman Sheikh, Alfateh</span>
+    <a href="#hero">alfatehcyber.dev</a>
+  </div>
+</footer>
+<script type="module" src="world.js"></script>
+</body>
+</html>

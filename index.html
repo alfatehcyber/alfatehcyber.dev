@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبدالرحمن شيخ | الفاتح</title>
+<meta name="description" content="عبدالرحمن شيخ، يدرس الأمن السيبراني في UTM ويطوّر المواقع والتطبيقات، ويقدّم للأفراد والمشاريع الصغيرة خدمات تقنية بنطاق واضح.">
+<link rel="canonical" href="https://alfatehcyber.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alfateh Cyber">
+<meta property="og:url" content="https://alfatehcyber.dev/">
+<meta property="og:title" content="عبدالرحمن شيخ | الفاتح">
+<meta property="og:description" content="تطوير المواقع والتطبيقات، والأمن السيبراني بالعربي.">
+<meta property="og:image" content="https://alfatehcyber.dev/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="شعار الفاتح وصورة عبدالرحمن شيخ">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ar" href="https://alfatehcyber.dev/">
+<link rel="alternate" hreflang="en" href="https://alfatehcyber.dev/en.html">
+<link rel="icon" href="assets/gate.svg">
+<link rel="preload" href="assets/plex-arabic-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+
+<canvas id="world" aria-hidden="true"></canvas>
+<header class="site-header band-dark">
+  <div class="wrap header-inner">
+    <a class="brand" href="#hero"><img src="assets/logo.png" alt="الفاتح" width="110" height="35"></a>
+    <nav class="site-nav" aria-label="أقسام الصفحة">
+      <a href="#projects">المشاريع</a>
+      <a href="#services">الخدمات</a>
+      <a href="#work">المختبر</a>
+      <a href="#about">عني</a>
+    </nav>
+    <div class="header-actions">
+      <a class="locale" href="en.html" lang="en" hreflang="en">English</a>
+      <a class="btn btn-small" href="#contact">تواصل</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section id="hero" data-shape="gate" class="band-dark hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title">عبدالرحمن شيخ<span class="accent" aria-hidden="true">.</span></h1>
+      <p class="hero-line">أطوّر المواقع والتطبيقات، وأشرح الأمن السيبراني بالعربي.</p>
+      <p class="hero-sub">من اليمن إلى ماليزيا. أدرس الأمن السيبراني في <bdi>UTM</bdi> وأتدرّب في مختبرات مصرّح بها، وأقدّم للأفراد والمشاريع الصغيرة خدمات تقنية بنطاق واضح.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#services">اطلب خدمة</a>
+        <a class="btn btn-ghost" href="#projects">تصفّح المشاريع</a>
+      </div>
+      <ul class="facts" aria-label="نبذة سريعة">
+        <li>أدرس في <bdi>UTM</bdi></li>
+        <li>أتدرّب على <bdi>HTB Academy</bdi> و<bdi>TryHackMe</bdi></li>
+        <li><a href="https://github.com/alfatehcyber">مشاريعي على <bdi>GitHub</bdi></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects" data-shape="network" class="band-light" aria-labelledby="projects-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="projects-title">مشاريع وتجارب مختارة</h2>
+      <p class="lead">أعمال بنيتها بنفسي، ومختبرات وثّقت ما تعلّمته منها.</p>
+    </div>
+    <div class="projects-layout">
+      <article class="feature">
+        <p class="tag" dir="ltr">Blue team / Splunk</p>
+        <h3 dir="ltr">SOC Home Lab &amp; Incident Investigation</h3>
+        <p>أنشأت مختبر <bdi>SOC</bdi> تدريبيًا في <bdi>VirtualBox</bdi>، وجمعت سجلات <bdi>Windows</bdi> و<bdi>Sysmon</bdi> في <bdi>Splunk</bdi>، ثم حلّلت أحداث الدخول وحققت في تنبيه موثّق بتقرير.</p>
+        <details class="feature-more">
+          <summary>تفاصيل المشروع</summary>
+          <p>بنيت بيئة تدريب افتراضية باستخدام <bdi>VirtualBox</bdi>: <bdi>Windows 10</bdi> و<bdi>Sysmon</bdi> لإرسال السجلات إلى <bdi>Splunk Enterprise</bdi> على <bdi>Ubuntu</bdi>. راجعت محاولات دخول فاشلة (<bdi>Event ID 4625</bdi>) وعمليات دخول <bdi>SMB</bdi> ناجحة (<bdi>Event ID 4624</bdi>)، وكتبت استعلامات <bdi>SPL</bdi> للتحقيق والتحقق من التنبيه، ثم وثّقت النتائج في تقرير الحادثة <bdi>INC-2026-001</bdi>.</p>
+        </details>
+      </article>
+
+      <aside class="htb" aria-labelledby="htb-title">
+        <h3 id="htb-title">تقدّمي في <bdi>HTB Academy</bdi></h3>
+        <div class="htb-meta">
+          <div><span>المستوى</span><strong>17</strong></div>
+          <div><span>وحدات مكتملة</span><strong>07</strong></div>
+        </div>
+        <ul class="htb-modules" aria-label="وحدات HTB Academy المكتملة" dir="ltr">
+          <li>Learning Process</li>
+          <li>Intro to Academy</li>
+          <li>Linux Fundamentals</li>
+          <li>Network Enumeration With Nmap</li>
+          <li>Information Gathering - Web Edition</li>
+          <li>Web Requests</li>
+          <li>Introduction to Web Applications</li>
+        </ul>
+        <p class="htb-updated">آخر تحديث: 3 ديسمبر 2026</p>
+      </aside>
+
+      <ul class="repos">
+        <li><a href="https://github.com/alfatehcyber/rentmanager">
+          <span class="tag" dir="ltr">React / Supabase</span>
+          <strong dir="ltr">RentManager</strong>
+          <span class="repo-desc">تطبيق لإدارة العقارات وتأجير الغرف، مبني باستخدام <bdi>React</bdi> و<bdi>Supabase</bdi>.</span>
+        </a></li>
+        <li><a href="https://github.com/alfatehcyber/cybersecurity-journey">
+          <span class="tag" dir="ltr">Notes / Labs</span>
+          <strong dir="ltr">Cybersecurity Journey</strong>
+          <span class="repo-desc">ملاحظات في الشبكات ولينكس وأمن الويب، وتمارين من <bdi>Hack The Box Academy</bdi> و<bdi>TryHackMe</bdi>.</span>
+        </a></li>
+        <li><a href="https://github.com/alfatehcyber/Alien-Buster11">
+          <span class="tag" dir="ltr">C++ / CMake</span>
+          <strong dir="ltr">Alien Buster</strong>
+          <span class="repo-desc">لعبة فضاء بلغة <bdi>C++</bdi>، فيها سفينة ولاعب وأعداء ونظام نقاط، مع ملفات اختبار للمكونات.</span>
+        </a></li>
+      </ul>
+      <p class="repos-more"><a class="link" href="https://github.com/alfatehcyber">كل مستودعاتي على <bdi>GitHub</bdi></a></p>
+    </div>
+  </div>
+</section>
+
+<section id="services" data-shape="shield" class="band-dark" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="services-title">خدمات تقنية بنطاق واضح</h2>
+      <p class="lead">أقدّم للأفراد والمشاريع الصغيرة خدمات في الويب والشبكات وقواعد البيانات، ومراجعات أمنية أساسية محددة النطاق.</p>
+      <p class="lead">الهدف تقليل فرص الهجوم: إعدادات أوضح، وصلاحيات أضيق، ونطاق متفق عليه مسبقًا.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card"><h3>مواقع وإصلاحات ويب</h3><p>مواقع تعريفية وصفحات هبوط متجاوبة، وإصلاح أعطال صغيرة في الصفحات، مع الاتفاق على النطاق قبل البدء.</p></article>
+      <article class="service-card"><h3>مراجعة أساسية لإعدادات موقعك</h3><p>مراجعة إعدادات مثل <bdi>HTTPS</bdi> والتحديثات والصلاحيات والنسخ الاحتياطي وترويسات الأمان، مع ملاحظات وخطوات مقترحة. ليست اختبار اختراق كاملًا ولا ضمانًا للأمان.</p></article>
+      <article class="service-card"><h3>قواعد بيانات للمشاريع الصغيرة</h3><p>تنظيم الجداول والعلاقات والصلاحيات الأساسية، وربط قاعدة بيانات مثل <bdi>Supabase</bdi> بتطبيق ويب عند ملاءمته.</p></article>
+      <article class="service-card"><h3>شبكات وأجهزة المنزل والمكتب الصغير</h3><p>إعداد الراوتر و<bdi>Wi‑Fi</bdi>، وتشخيص مشاكل الاتصال والحاسوب، وضبط التحديثات والنسخ الاحتياطي.</p></article>
+    </div>
+    <div class="service-note">
+      <p>يُنفّذ الفحص الأمني على الأنظمة التي تملكها أو لديك تفويض صريح بفحصها، وضمن نطاق نتفق عليه مسبقًا.</p>
+      <a class="btn" href="mailto:alfatehcyber@gmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9">استفسر عن خدمة</a>
+    </div>
+  </div>
+</section>
+
+<section id="work" data-shape="packets" class="band-light" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="work-title">من داخل المختبر</h2>
+      <p class="lead">ثلاث زوايا أتعلم منها كيف تتحرك البيانات، وأين تُفرض الصلاحيات، وكيف نقرأ الإشارات الأمنية.</p>
+    </div>
+    <div class="cases">
+      <details><summary>قراءة حركة الشبكة</summary><p>أبدأ بحزمة واحدة في <bdi>Wireshark</bdi>. أقرأ المصدر والوجهة والبروتوكول، ثم أقارن طلب <bdi>ICMP</bdi> بالرد لأفهم اتجاه الاتصال.</p></details>
+      <details><summary>أمن تطبيقات الويب</summary><p>في مختبر مصرح به، أقارن استجابة الخادم لحسابين مختلفين لفهم أين يتحقق التطبيق من الصلاحيات.</p></details>
+      <details><summary>تحليل التنبيهات الأمنية</summary><p>أرتب وقت الدخول والجهاز والتغييرات اللاحقة في خط زمني، وأستخدم السياق لتحديد ما يستحق التحقيق.</p></details>
+    </div>
+
+    <div class="blueprint" id="blueprint">
+      <h3>من الإشارة إلى الاستجابة</h3>
+      <p class="lead">سيناريو تعليمي لدخول من جهاز جديد، يوضّح كيف تتعاون مصادر السجلات والتحليل والاستجابة.</p>
+      <fieldset class="flow">
+        <legend>اختر مرحلة لعرضها على المخطط</legend>
+        <input type="radio" name="phase" id="sense" checked><label for="sense">1. الرصد</label>
+        <input type="radio" name="phase" id="triage"><label for="triage">2. التحليل</label>
+        <input type="radio" name="phase" id="respond"><label for="respond">3. الاستجابة</label>
+        <div class="pipeline" dir="ltr" aria-hidden="true"><span>Identity logs</span><i>→</i><span>SIEM triage</span><i>→</i><span>Response playbook</span></div>
+        <div class="flow-copy">
+          <article><h4>من أين جاءت الإشارة؟</h4><p>يسجّل نظام الهوية دخولًا من جهاز جديد. نرسل وقت الدخول ومعرّف الجهاز إلى منصة مراقبة السجلات.</p></article>
+          <article><h4>ما الذي يرفع أولوية التنبيه؟</h4><p>نقارن الجهاز والتوقيت بنشاط الحساب المعتاد، ونربط التنبيه بأي تغيير لاحق، مثل تعديل بريد الاسترداد.</p></article>
+          <article><h4>كيف نتصرف إذا تأكد الاشتباه؟</h4><p>نتحقق من صاحب الحساب، ونوثّق الأدلة. إذا تأكد النشاط غير المصرح به، نلغي الجلسات المشبوهة وفق إجراء الاستجابة المعتمد.</p></article>
+        </div>
+      </fieldset>
+    </div>
+  </div>
+</section>
+
+<section id="about" data-shape="globe" class="band-sand" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <figure class="arch-portrait"><img src="assets/portrait-cutout.webp" width="560" height="856" alt="عبدالرحمن شيخ" loading="lazy" decoding="async"></figure>
+    <div class="about-copy">
+      <h2 id="about-title">من اليمن إلى ماليزيا</h2>
+      <p>أنا عبدالرحمن شيخ، أدرس الأمن السيبراني في جامعة التكنولوجيا الماليزية (<bdi>UTM</bdi>). أتعلّم تحليل الشبكات وأمن الويب وأساسيات اختبار الاختراق، عبر التمارين العملية والمختبرات المصرّح بها.</p>
+      <p>وإلى جانب الأمن السيبراني، أبني مواقع وتطبيقات ويب وتطبيقات للجوال، ولدي معرفة عملية بقواعد البيانات، كما في مشروع <bdi>RentManager</bdi> المبني بـ<bdi>React</bdi> و<bdi>Supabase</bdi>.</p>
+      <p>أشارك رحلتي بالعربية عبر «الفاتح»، من أساسيات الحماية الرقمية إلى طريقة التفكير داخل المختبر.</p>
+      <ul class="chips" aria-label="بيئات التعلم" dir="ltr"><li>Hack The Box</li><li>TryHackMe</li><li>Green Armor</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" data-shape="gate" class="band-dark" aria-labelledby="contact-title">
+  <div class="wrap contact-inner">
+    <h2 id="contact-title">تواصل معي</h2>
+    <p class="lead">للاستفسار عن خدمة، أو لمناقشة مشروع تقني نتعاون فيه.</p>
+    <a class="contact-email" href="mailto:alfatehcyber@gmail.com" dir="ltr">alfatehcyber@gmail.com</a>
+    <ul class="contact-links">
+      <li><a href="https://www.instagram.com/alfatehcyber/" dir="ltr">Instagram @alfatehcyber</a></li>
+      <li><a href="https://www.linkedin.com/in/abdulrahman-khaled-abdullah-sheikh-753328338/" dir="ltr">LinkedIn</a></li>
+      <li><a href="https://github.com/alfatehcyber" dir="ltr">GitHub alfatehcyber</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer band-dark">
+  <div class="wrap footer-inner">
+    <span>عبدالرحمن شيخ، الفاتح</span>
+    <a href="#hero" dir="ltr">alfatehcyber.dev</a>
+  </div>
+</footer>
+<script type="module" src="world.js"></script>
+</body>
+</html>
